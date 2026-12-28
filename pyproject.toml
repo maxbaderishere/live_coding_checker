@@ -1,0 +1,23 @@
+[project]
+name = "live-coding"
+version = "0.1.0"
+description = "Локальный тестировщик задач в стиле LeetCode"
+requires-python = ">=3.12"
+dependencies = []
+
+[dependency-groups]
+dev = ["pytest", "mypy", "ruff"]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.mypy]
+strict = true
+files = ["judge", "tests"]
+
+[tool.ruff]
+line-length = 100
