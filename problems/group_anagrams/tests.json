@@ -1,0 +1,11 @@
+{
+  "entry": "groupAnagrams",
+  "compare": "unordered_nested",
+  "cases": [
+    {"args": [["eat", "tea", "tan", "ate", "nat", "bat"]], "expected": [["bat"], ["nat", "tan"], ["ate", "eat", "tea"]]},
+    {"args": [[""]], "expected": [[""]]},
+    {"args": [["a"]], "expected": [["a"]]},
+    {"args": [["abb", "aab", "bab"]], "expected": [["abb", "bab"], ["aab"]]},
+    {"args": [["x", "x"]], "expected": [["x", "x"]]}
+  ]
+}

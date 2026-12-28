@@ -1,0 +1,11 @@
+{
+  "entry": "longestPalindrome",
+  "compare": "any_of",
+  "cases": [
+    {"args": ["babad"], "expected": ["bab", "aba"]},
+    {"args": ["cbbd"], "expected": ["bb"]},
+    {"args": ["a"], "expected": ["a"]},
+    {"args": ["ac"], "expected": ["a", "c"]},
+    {"args": ["forgeeksskeegfor"], "expected": ["geeksskeeg"]}
+  ]
+}

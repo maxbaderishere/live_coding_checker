@@ -1,0 +1,10 @@
+{
+  "entry": "isAnagram",
+  "cases": [
+    {"args": ["anagram", "nagaram"], "expected": true},
+    {"args": ["rat", "car"], "expected": false},
+    {"args": ["a", "ab"], "expected": false},
+    {"args": ["aacc", "ccac"], "expected": false},
+    {"args": ["", ""], "expected": true}
+  ]
+}

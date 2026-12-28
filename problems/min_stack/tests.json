@@ -1,0 +1,9 @@
+{
+  "entry": "MinStack",
+  "kind": "class",
+  "cases": [
+    {"ops": ["MinStack", "push", "push", "push", "getMin", "pop", "top", "getMin"], "args": [[], [-2], [0], [-3], [], [], [], []], "expected": [null, null, null, null, -3, null, 0, -2]},
+    {"ops": ["MinStack", "push", "push", "getMin", "pop", "getMin"], "args": [[], [1], [1], [], [], []], "expected": [null, null, null, 1, null, 1]},
+    {"ops": ["MinStack", "push", "push", "push", "pop", "getMin", "pop", "push", "getMin", "top"], "args": [[], [5], [3], [4], [], [], [], [7], [], []], "expected": [null, null, null, null, null, 3, null, null, 5, 7]}
+  ]
+}

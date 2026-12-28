@@ -1,0 +1,9 @@
+{
+  "entry": "levelOrder",
+  "cases": [
+    {"args": [[3, 9, 20, null, null, 15, 7]], "expected": [[3], [9, 20], [15, 7]]},
+    {"args": [[1]], "expected": [[1]]},
+    {"args": [[]], "expected": []},
+    {"args": [[1, 2, 3, 4, null, null, 5]], "expected": [[1], [2, 3], [4, 5]]}
+  ]
+}
