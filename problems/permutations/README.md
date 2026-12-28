@@ -1,7 +1,7 @@
 # Permutations
 
-Дан массив `nums` из различных целых чисел. Верни все возможные перестановки его элементов.
+Given an array `nums` of distinct integers, return all possible permutations of its elements.
 
-Порядок самих перестановок в ответе не важен.
+The order of the permutations in the answer does not matter.
 
-**Пример:** `[0, 1]` → `[[0, 1], [1, 0]]`
+**Example:** `[0, 1]` → `[[0, 1], [1, 0]]`

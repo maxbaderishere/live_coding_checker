@@ -1,7 +1,7 @@
 # Merge Two Sorted Lists
 
-Даны головы двух отсортированных по возрастанию связных списков `list1` и `list2`. Объедини их в один отсортированный список и верни его голову.
+Given the heads of two linked lists sorted in ascending order, `list1` and `list2`, merge them into one sorted list and return its head.
 
-У узла `ListNode` есть поля `val` и `next`. В тестах список записан обычным массивом.
+Each `ListNode` has the fields `val` and `next`. In the tests a list is written as a plain array.
 
-**Пример:** `[1, 2, 4]` и `[1, 3, 4]` → `[1, 1, 2, 3, 4, 4]`
+**Example:** `[1, 2, 4]` and `[1, 3, 4]` → `[1, 1, 2, 3, 4, 4]`

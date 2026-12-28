@@ -1,7 +1,7 @@
 # Two Sum
 
-Дан массив целых чисел `nums` и число `target`. Верни индексы двух элементов, сумма которых равна `target`.
+Given an array of integers `nums` and a number `target`, return the indices of the two elements that add up to `target`.
 
-Ответ всегда существует и единственный. Один и тот же элемент нельзя взять дважды. Порядок индексов не важен.
+There is always exactly one answer. You may not use the same element twice. The order of the indices does not matter.
 
-**Пример:** `nums = [2, 7, 11, 15]`, `target = 9` → `[0, 1]`
+**Example:** `nums = [2, 7, 11, 15]`, `target = 9` → `[0, 1]`

@@ -1,5 +1,5 @@
 # Valid Anagram
 
-Даны строки `s` и `t` из строчных латинских букв. Верни `true`, если `t` составлена из тех же букв, что и `s`, взятых столько же раз.
+Given strings `s` and `t` of lowercase English letters, return `true` if `t` uses the same letters as `s`, each the same number of times.
 
-**Пример:** `s = "anagram"`, `t = "nagaram"` → `true`
+**Example:** `s = "anagram"`, `t = "nagaram"` → `true`

@@ -1,5 +1,5 @@
 # Longest Substring Without Repeating Characters
 
-Дана строка `s`. Верни длину самой длинной подстроки без повторяющихся символов.
+Given a string `s`, return the length of its longest substring without repeating characters.
 
-**Пример:** `"abcabcbb"` → `3`, подстрока `"abc"`
+**Example:** `"abcabcbb"` → `3`, the substring `"abc"`

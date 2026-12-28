@@ -1,4 +1,4 @@
-"""Код дочернего процесса: загружает решение и прогоняет на нём тесты."""
+"""Child process code: loads a solution and runs the tests against it."""
 
 import bisect
 import collections
@@ -27,7 +27,7 @@ from judge.structures import ListNode, TreeNode, build, dump
 
 MAX_TRACEBACK_FRAMES = 5
 
-# Имена, доступные в решении без импорта, чтобы работал код, скопированный с LeetCode.
+# Names available to solutions without imports, so code copied from LeetCode just works.
 PRELUDE: dict[str, Any] = {
     **{name: getattr(typing, name) for name in ("Any", "Dict", "List", "Optional", "Set", "Tuple")},
     **{name: getattr(collections, name) for name in ("Counter", "defaultdict", "deque")},
@@ -60,10 +60,10 @@ class CaseResult:
 
 
 def work(connection: Connection, problem: Problem, first_case: int) -> None:
-    """Отправляет ошибку загрузки (или None), затем по одному CaseResult на тест."""
+    """Sends the load error (or None), then one CaseResult per test."""
     try:
         module = _load_solution(problem)
-    except Exception as err:  # noqa: BLE001 - решение может бросить что угодно
+    except Exception as err:  # noqa: BLE001 - a solution may raise anything
         connection.send(_describe(err, problem.solution_path))
         return
     connection.send(None)
@@ -75,16 +75,16 @@ def _load_solution(problem: Problem) -> ModuleType:
     path = problem.solution_path
     spec = importlib.util.spec_from_file_location(f"solution_{problem.name}", path)
     if spec is None or spec.loader is None:
-        raise ImportError(f"не удалось загрузить {path}")
+        raise ImportError(f"could not load {path}")
     module = importlib.util.module_from_spec(spec)
     module.__dict__.update(PRELUDE)
     spec.loader.exec_module(module)
 
     class_name = problem.entry if problem.kind is Kind.CLASS else "Solution"
     if not hasattr(module, class_name):
-        raise AttributeError(f"в solution.py нет класса {class_name}")
+        raise AttributeError(f"solution.py has no class {class_name}")
     if problem.kind is not Kind.CLASS and not hasattr(module.Solution, problem.entry):
-        raise AttributeError(f"в классе Solution нет метода {problem.entry}")
+        raise AttributeError(f"class Solution has no method {problem.entry}")
     return module
 
 
@@ -99,7 +99,7 @@ def _run_case(module: ModuleType, problem: Problem, case: Case) -> CaseResult:
                 actual = _call_method(module.Solution(), problem, case)
         seconds = time.perf_counter() - started
         passed = COMPARATORS[problem.compare](actual, case.expected)
-    except Exception as err:  # noqa: BLE001 - решение может бросить что угодно
+    except Exception as err:  # noqa: BLE001 - a solution may raise anything
         error = _describe(err, problem.solution_path)
         return CaseResult(Status.ERROR, error=error, stdout=stdout.getvalue())
     status = Status.PASSED if passed else Status.WRONG
@@ -121,7 +121,7 @@ def _call_method(solution: Any, problem: Problem, case: Case) -> Any:
 
 
 def _call_class(cls: Any, case: Case) -> list[Any]:
-    """Первая операция создаёт объект, остальные вызывают его методы (формат LeetCode)."""
+    """The first operation creates the object, the rest call its methods (LeetCode format)."""
     args = deepcopy(case.args)
     instance = cls(*args[0])
     calls = zip(case.ops[1:], args[1:], strict=True)
@@ -129,7 +129,7 @@ def _call_class(cls: Any, case: Case) -> list[Any]:
 
 
 def _describe(err: Exception, solution_path: Path) -> str:
-    """Трейсбек только из файла решения, без внутренностей тестировщика."""
+    """Traceback from the solution file only, without the judge's internals."""
     frames = [
         frame
         for frame in traceback.extract_tb(err.__traceback__)

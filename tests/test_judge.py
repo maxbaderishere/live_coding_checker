@@ -90,9 +90,9 @@ class Counter:
     ("code", "message"),
     [
         ("class Solution:\n    def f(self)\n", "SyntaxError"),
-        ("x = 1", "нет класса Solution"),
-        ("class Solution: pass", "нет метода f"),
-        ("import os; os._exit(1)", "завершился"),
+        ("x = 1", "has no class Solution"),
+        ("class Solution: pass", "has no method f"),
+        ("import os; os._exit(1)", "exited"),
     ],
 )
 def test_broken_solution(tmp_path: Path, code: str, message: str) -> None:
@@ -103,10 +103,10 @@ def test_broken_solution(tmp_path: Path, code: str, message: str) -> None:
 @pytest.mark.parametrize(
     ("config", "message"),
     [
-        ({"compare": "magic"}, "неизвестный compare"),
+        ({"compare": "magic"}, "unknown compare"),
         ({"kind": "magic"}, "magic"),
         ({"time_limit": 0}, "time_limit"),
-        ({"kind": "class"}, "одной длины"),
+        ({"kind": "class"}, "same length"),
     ],
 )
 def test_invalid_tests_json(tmp_path: Path, config: dict[str, Any], message: str) -> None:
@@ -140,7 +140,7 @@ def test_tree_round_trip(values: list[int | None]) -> None:
 def test_cyclic_list_is_reported() -> None:
     node = ListNode(1)
     node.next = node
-    with pytest.raises(ValueError, match="цикл"):
+    with pytest.raises(ValueError, match="cycle"):
         dump(node)
 
 
@@ -150,7 +150,7 @@ def test_cli_new_then_run(tmp_path: Path, capsys: pytest.CaptureFixture[str]) ->
     assert main(["new", "../demo", "solve"], tmp_path) == 2
     assert main(["run"], tmp_path) == 0
     assert main(["run", "missing"], tmp_path) == 2
-    assert "Accepted: пройдено 1 из 1" in capsys.readouterr().out
+    assert "Accepted: passed 1 of 1" in capsys.readouterr().out
 
 
 @pytest.mark.parametrize("directory", sorted(PROBLEMS_DIR.iterdir()), ids=lambda path: path.name)

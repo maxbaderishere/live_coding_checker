@@ -1,7 +1,7 @@
 # Container With Most Water
 
-Дан массив `height`: на позиции `i` стоит вертикальная стенка высотой `height[i]`. Выбери две стенки так, чтобы между ними поместилось больше всего воды, и верни этот объём.
+You are given an array `height`: a vertical wall of height `height[i]` stands at position `i`. Choose two walls that hold the most water between them and return that amount.
 
-Объём равен расстоянию между стенками, умноженному на высоту меньшей из них.
+The amount equals the distance between the walls multiplied by the height of the shorter one.
 
-**Пример:** `[1, 8, 6, 2, 5, 4, 8, 3, 7]` → `49`
+**Example:** `[1, 8, 6, 2, 5, 4, 8, 3, 7]` → `49`

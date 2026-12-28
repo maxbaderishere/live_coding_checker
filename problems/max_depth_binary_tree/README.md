@@ -1,7 +1,7 @@
 # Maximum Depth of Binary Tree
 
-Дан корень бинарного дерева `root`. Верни его глубину: число узлов на самом длинном пути от корня до листа.
+Given the root of a binary tree `root`, return its depth: the number of nodes on the longest path from the root to a leaf.
 
-У узла `TreeNode` есть поля `val`, `left` и `right`. В тестах дерево записано по уровням, `null` означает отсутствие узла.
+Each `TreeNode` has the fields `val`, `left` and `right`. In the tests a tree is written level by level, and `null` marks a missing node.
 
-**Пример:** `[3, 9, 20, null, null, 15, 7]` → `3`
+**Example:** `[3, 9, 20, null, null, 15, 7]` → `3`

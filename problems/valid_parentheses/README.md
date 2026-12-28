@@ -1,5 +1,5 @@
 # Valid Parentheses
 
-Дана строка `s` только из символов `()[]{}`. Определи, правильно ли расставлены скобки: каждая открывающая закрыта скобкой того же типа и в верном порядке.
+Given a string `s` made up only of the characters `()[]{}`, decide whether the brackets are balanced: every opening bracket is closed by one of the same type and in the right order.
 
-**Примеры:** `"()[]{}"` → `true`, `"(]"` → `false`
+**Examples:** `"()[]{}"` → `true`, `"(]"` → `false`

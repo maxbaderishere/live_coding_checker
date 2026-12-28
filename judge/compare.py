@@ -1,4 +1,4 @@
-"""Способы сравнить ответ решения с ожидаемым."""
+"""Ways to compare a solution's answer with the expected one."""
 
 import math
 from collections.abc import Callable
@@ -8,7 +8,7 @@ FLOAT_TOLERANCE = 1e-5
 
 
 def exact(actual: Any, expected: Any) -> bool:
-    """Полное совпадение; числа с плавающей точкой сравниваются с допуском."""
+    """Exact match; floating-point numbers are compared with a tolerance."""
     if isinstance(actual, list) and isinstance(expected, list):
         return len(actual) == len(expected) and all(map(exact, actual, expected))
     if isinstance(expected, float) and isinstance(actual, (int, float)):
@@ -17,14 +17,14 @@ def exact(actual: Any, expected: Any) -> bool:
 
 
 def unordered(actual: Any, expected: Any) -> bool:
-    """Порядок элементов верхнего уровня не важен."""
+    """The order of top-level elements does not matter."""
     if not isinstance(actual, list):
         return False
     return exact(sorted(actual, key=repr), sorted(expected, key=repr))
 
 
 def unordered_nested(actual: Any, expected: Any) -> bool:
-    """Не важен порядок ни групп, ни элементов внутри них (3Sum, Group Anagrams)."""
+    """Neither the order of groups nor the order inside them matters (3Sum, Group Anagrams)."""
     if not isinstance(actual, list) or not all(isinstance(group, list) for group in actual):
         return False
     return unordered(
@@ -34,7 +34,7 @@ def unordered_nested(actual: Any, expected: Any) -> bool:
 
 
 def any_of(actual: Any, expected: Any) -> bool:
-    """expected содержит список допустимых ответов, подходит любой."""
+    """expected holds a list of accepted answers; any of them passes."""
     return any(exact(actual, option) for option in expected)
 
 

@@ -1,7 +1,7 @@
 # Binary Tree Level Order Traversal
 
-Дан корень бинарного дерева `root`. Верни значения узлов по уровням: сверху вниз, внутри уровня слева направо.
+Given the root of a binary tree `root`, return the node values level by level: top to bottom, and left to right within a level.
 
-У узла `TreeNode` есть поля `val`, `left` и `right`. В тестах дерево записано по уровням, `null` означает отсутствие узла.
+Each `TreeNode` has the fields `val`, `left` and `right`. In the tests a tree is written level by level, and `null` marks a missing node.
 
-**Пример:** `[3, 9, 20, null, null, 15, 7]` → `[[3], [9, 20], [15, 7]]`
+**Example:** `[3, 9, 20, null, null, 15, 7]` → `[[3], [9, 20], [15, 7]]`

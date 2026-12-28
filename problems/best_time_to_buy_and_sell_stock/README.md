@@ -1,5 +1,5 @@
 # Best Time to Buy and Sell Stock
 
-Дан массив `prices`, где `prices[i]` — цена акции в день `i`. Можно один раз купить и один раз продать в один из следующих дней. Верни максимальную прибыль или `0`, если заработать нельзя.
+You are given an array `prices`, where `prices[i]` is the stock price on day `i`. You may buy once and sell once on a later day. Return the maximum profit, or `0` if no profit is possible.
 
-**Пример:** `[7, 1, 5, 3, 6, 4]` → `5`: купить за 1, продать за 6
+**Example:** `[7, 1, 5, 3, 6, 4]` → `5`: buy at 1, sell at 6

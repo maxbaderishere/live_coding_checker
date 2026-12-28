@@ -1,7 +1,7 @@
 # Search in Rotated Sorted Array
 
-Отсортированный по возрастанию массив без повторов циклически сдвинули: например, из `[0, 1, 2, 4, 5]` получилось `[4, 5, 0, 1, 2]`. Дан такой массив `nums` и число `target`. Верни индекс `target` или `-1`, если его нет.
+An array sorted in ascending order without duplicates was rotated: for example, `[0, 1, 2, 4, 5]` became `[4, 5, 0, 1, 2]`. Given such an array `nums` and a number `target`, return the index of `target`, or `-1` if it is missing.
 
-Реши за O(log n).
+Solve it in O(log n).
 
-**Пример:** `nums = [4, 5, 6, 7, 0, 1, 2]`, `target = 0` → `4`
+**Example:** `nums = [4, 5, 6, 7, 0, 1, 2]`, `target = 0` → `4`

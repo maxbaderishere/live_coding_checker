@@ -1,7 +1,7 @@
 # Top K Frequent Elements
 
-Дан массив целых чисел `nums` и число `k`. Верни `k` самых частых элементов. Гарантируется, что ответ единственный.
+Given an array of integers `nums` and a number `k`, return the `k` most frequent elements. The answer is guaranteed to be unique.
 
-Порядок элементов в ответе не важен.
+The order of the elements in the answer does not matter.
 
-**Пример:** `nums = [1, 1, 1, 2, 2, 3]`, `k = 2` → `[1, 2]`
+**Example:** `nums = [1, 1, 1, 2, 2, 3]`, `k = 2` → `[1, 2]`

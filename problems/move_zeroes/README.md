@@ -1,7 +1,7 @@
 # Move Zeroes
 
-Дан массив `nums`. Перенеси все нули в конец, сохранив порядок остальных элементов.
+Given an array `nums`, move all zeroes to the end while keeping the order of the other elements.
 
-Меняй сам массив `nums`, возвращать ничего не нужно.
+Modify `nums` itself; you do not need to return anything.
 
-**Пример:** `[0, 1, 0, 3, 12]` → `[1, 3, 12, 0, 0]`
+**Example:** `[0, 1, 0, 3, 12]` → `[1, 3, 12, 0, 0]`

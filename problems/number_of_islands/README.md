@@ -1,5 +1,5 @@
 # Number of Islands
 
-Дана прямоугольная карта `grid`, где `"1"` означает сушу, а `"0"` воду. Верни количество островов. Остров состоит из клеток суши, соединённых по горизонтали или вертикали.
+You are given a rectangular map `grid`, where `"1"` is land and `"0"` is water. Return the number of islands. An island is a group of land cells connected horizontally or vertically.
 
-**Пример:** `[["1", "1", "0"], ["0", "0", "0"], ["0", "0", "1"]]` → `2`
+**Example:** `[["1", "1", "0"], ["0", "0", "0"], ["0", "0", "1"]]` → `2`

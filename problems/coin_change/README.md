@@ -1,5 +1,5 @@
 # Coin Change
 
-Даны номиналы монет `coins` и сумма `amount`. Верни наименьшее число монет, которыми можно набрать эту сумму, или `-1`, если это невозможно. Монет каждого номинала сколько угодно.
+Given coin denominations `coins` and a sum `amount`, return the smallest number of coins that make up that sum, or `-1` if it is impossible. You have an unlimited number of coins of each denomination.
 
-**Пример:** `coins = [1, 2, 5]`, `amount = 11` → `3`: `5 + 5 + 1`
+**Example:** `coins = [1, 2, 5]`, `amount = 11` → `3`: `5 + 5 + 1`

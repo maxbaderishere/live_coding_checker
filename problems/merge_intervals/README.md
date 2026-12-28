@@ -1,7 +1,7 @@
 # Merge Intervals
 
-Дан массив отрезков `intervals`, каждый в виде `[start, end]`. Объедини пересекающиеся отрезки и верни результат. Отрезки с общей границей тоже считаются пересекающимися.
+Given an array of intervals `intervals`, each in the form `[start, end]`, merge the overlapping ones and return the result. Intervals that share an endpoint also count as overlapping.
 
-Порядок отрезков в ответе не важен.
+The order of the intervals in the answer does not matter.
 
-**Пример:** `[[1, 3], [2, 6], [8, 10]]` → `[[1, 6], [8, 10]]`
+**Example:** `[[1, 3], [2, 6], [8, 10]]` → `[[1, 6], [8, 10]]`

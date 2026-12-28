@@ -1,7 +1,7 @@
 # Product of Array Except Self
 
-Дан массив целых чисел `nums`. Верни массив, где на позиции `i` стоит произведение всех элементов `nums`, кроме `nums[i]`.
+Given an array of integers `nums`, return an array where position `i` holds the product of all elements of `nums` except `nums[i]`.
 
-Реши за O(n) и без деления.
+Solve it in O(n) and without division.
 
-**Пример:** `[1, 2, 3, 4]` → `[24, 12, 8, 6]`
+**Example:** `[1, 2, 3, 4]` → `[24, 12, 8, 6]`

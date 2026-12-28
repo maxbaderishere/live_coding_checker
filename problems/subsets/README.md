@@ -1,7 +1,7 @@
 # Subsets
 
-Дан массив `nums` из различных целых чисел. Верни все его подмножества, включая пустое.
+Given an array `nums` of distinct integers, return all of its subsets, including the empty one.
 
-Порядок подмножеств и чисел внутри них не важен, повторов быть не должно.
+The order of the subsets and of the numbers inside them does not matter, but there must be no duplicates.
 
-**Пример:** `[1, 2]` → `[[], [1], [2], [1, 2]]`
+**Example:** `[1, 2]` → `[[], [1], [2], [1, 2]]`

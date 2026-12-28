@@ -1,7 +1,7 @@
 # Invert Binary Tree
 
-Дан корень бинарного дерева `root`. Отрази дерево зеркально: у каждого узла поменяй местами левое и правое поддеревья. Верни корень.
+Given the root of a binary tree `root`, mirror the tree: swap the left and right subtrees of every node. Return the root.
 
-У узла `TreeNode` есть поля `val`, `left` и `right`. В тестах дерево записано по уровням, `null` означает отсутствие узла.
+Each `TreeNode` has the fields `val`, `left` and `right`. In the tests a tree is written level by level, and `null` marks a missing node.
 
-**Пример:** `[4, 2, 7, 1, 3, 6, 9]` → `[4, 7, 2, 9, 6, 3, 1]`
+**Example:** `[4, 2, 7, 1, 3, 6, 9]` → `[4, 7, 2, 9, 6, 3, 1]`

@@ -1,5 +1,5 @@
 # Climbing Stairs
 
-Лестница состоит из `n` ступенек. За один шаг можно подняться на одну или две. Верни число разных способов дойти до верха.
+A staircase has `n` steps. You can climb one or two steps at a time. Return the number of different ways to reach the top.
 
-**Пример:** `3` → `3`: `1+1+1`, `1+2`, `2+1`
+**Example:** `3` → `3`: `1+1+1`, `1+2`, `2+1`

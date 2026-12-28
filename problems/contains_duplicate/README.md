@@ -1,5 +1,5 @@
 # Contains Duplicate
 
-Дан массив целых чисел `nums`. Верни `true`, если хотя бы одно значение встречается в нём больше одного раза, иначе `false`.
+Given an array of integers `nums`, return `true` if any value appears in it more than once, and `false` otherwise.
 
-**Пример:** `[1, 2, 3, 1]` → `true`
+**Example:** `[1, 2, 3, 1]` → `true`

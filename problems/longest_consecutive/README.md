@@ -1,7 +1,7 @@
 # Longest Consecutive Sequence
 
-Дан неотсортированный массив целых чисел `nums`. Верни длину самой длинной последовательности идущих подряд чисел. В массиве они могут стоять в любом порядке.
+Given an unsorted array of integers `nums`, return the length of the longest run of consecutive numbers. They can appear in the array in any order.
 
-Реши за O(n).
+Solve it in O(n).
 
-**Пример:** `[100, 4, 200, 1, 3, 2]` → `4`, последовательность `1, 2, 3, 4`
+**Example:** `[100, 4, 200, 1, 3, 2]` → `4`, the run `1, 2, 3, 4`

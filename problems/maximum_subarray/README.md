@@ -1,5 +1,5 @@
 # Maximum Subarray
 
-Дан непустой массив целых чисел `nums`. Найди непрерывный непустой подмассив с наибольшей суммой и верни эту сумму.
+Given a non-empty array of integers `nums`, find the contiguous non-empty subarray with the largest sum and return that sum.
 
-**Пример:** `[-2, 1, -3, 4, -1, 2, 1, -5, 4]` → `6`, подмассив `[4, -1, 2, 1]`
+**Example:** `[-2, 1, -3, 4, -1, 2, 1, -5, 4]` → `6`, the subarray `[4, -1, 2, 1]`

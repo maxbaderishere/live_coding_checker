@@ -1,4 +1,4 @@
-"""Запуск решения в отдельном процессе с ограничением времени на каждый тест."""
+"""Runs a solution in a separate process with a time limit per test."""
 
 import multiprocessing
 from collections.abc import Iterator
@@ -10,11 +10,11 @@ LOAD_TIMEOUT = 15.0
 
 
 class SolutionLoadError(Exception):
-    """solution.py не удалось импортировать."""
+    """solution.py could not be imported."""
 
 
 def run_problem(problem: Problem) -> Iterator[CaseResult]:
-    """Выдаёт результаты по порядку. После зависания или падения процесс запускается заново."""
+    """Yields results in order. After a hang or a crash the process is restarted."""
     done = 0
     while done < len(problem.cases):
         for result in _run_process(problem, done):
@@ -31,10 +31,12 @@ def _run_process(problem: Problem, first_case: int) -> Iterator[CaseResult]:
     try:
         try:
             if not receiver.poll(LOAD_TIMEOUT):
-                raise SolutionLoadError("файл выполняется слишком долго: проверь код вне класса")
+                raise SolutionLoadError(
+                    "the file takes too long to run: check the code outside the class"
+                )
             load_error = receiver.recv()
         except (EOFError, OSError) as err:
-            raise SolutionLoadError("процесс завершился при загрузке файла") from err
+            raise SolutionLoadError("the process exited while loading the file") from err
         if load_error is not None:
             raise SolutionLoadError(load_error)
 
@@ -45,7 +47,7 @@ def _run_process(problem: Problem, first_case: int) -> Iterator[CaseResult]:
                     return
                 result: CaseResult = receiver.recv()
             except (EOFError, OSError):
-                yield CaseResult(Status.ERROR, error="процесс решения аварийно завершился")
+                yield CaseResult(Status.ERROR, error="the solution process crashed")
                 return
             yield result
     finally:

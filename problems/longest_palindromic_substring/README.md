@@ -1,5 +1,5 @@
 # Longest Palindromic Substring
 
-Дана непустая строка `s`. Верни её самую длинную подстроку-палиндром. Если таких несколько, подойдёт любая.
+Given a non-empty string `s`, return its longest palindromic substring. If there are several, any of them is accepted.
 
-**Пример:** `"babad"` → `"bab"` или `"aba"`
+**Example:** `"babad"` → `"bab"` or `"aba"`

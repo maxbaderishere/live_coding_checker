@@ -1,7 +1,7 @@
 # Group Anagrams
 
-Дан массив строк `strs`. Собери анаграммы в группы: в одной группе лежат слова из одинакового набора букв.
+Given an array of strings `strs`, group the anagrams together: words in one group are made of the same set of letters.
 
-Порядок групп и слов внутри них не важен.
+The order of the groups and of the words inside them does not matter.
 
-**Пример:** `["eat", "tea", "tan", "ate", "nat", "bat"]` → `[["bat"], ["nat", "tan"], ["ate", "eat", "tea"]]`
+**Example:** `["eat", "tea", "tan", "ate", "nat", "bat"]` → `[["bat"], ["nat", "tan"], ["ate", "eat", "tea"]]`

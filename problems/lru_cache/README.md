@@ -1,9 +1,9 @@
 # LRU Cache
 
-Реализуй кэш, который вытесняет элемент, не использовавшийся дольше всех:
+Implement a cache that evicts the item that has gone unused the longest:
 
-- `LRUCache(capacity)` создаёт кэш на `capacity` элементов
-- `get(key)` возвращает значение или `-1`, если ключа нет
-- `put(key, value)` добавляет или обновляет значение; при переполнении удаляет самый давно не использованный ключ
+- `LRUCache(capacity)` creates a cache that holds `capacity` items
+- `get(key)` returns the value, or `-1` if the key is missing
+- `put(key, value)` adds or updates a value; when the cache overflows, it removes the least recently used key
 
-И `get`, и `put` считаются использованием ключа. Обе операции должны работать за O(1).
+Both `get` and `put` count as using the key. Both operations must run in O(1).

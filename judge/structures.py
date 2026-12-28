@@ -1,4 +1,4 @@
-"""ListNode и TreeNode, а также их преобразование в списки из tests.json и обратно."""
+"""ListNode and TreeNode, and their conversion to and from the lists in tests.json."""
 
 from __future__ import annotations
 
@@ -23,7 +23,7 @@ class TreeNode:
 
 
 def build(value: Any, hint: Any) -> Any:
-    """Превращает значение из JSON в аргумент решения, опираясь на аннотацию типа."""
+    """Turns a JSON value into a solution argument based on the type annotation."""
     hint = _strip_optional(hint)
     if value is None:
         return None
@@ -37,7 +37,7 @@ def build(value: Any, hint: Any) -> Any:
 
 
 def dump(value: Any, hint: Any = None) -> Any:
-    """Превращает ответ решения в значение, сравнимое с JSON."""
+    """Turns a solution's answer into a value comparable with JSON."""
     hint = _strip_optional(hint)
     if value is None:
         return [] if hint in (ListNode, TreeNode) else None
@@ -72,7 +72,7 @@ def _dump_list(head: ListNode) -> list[int]:
     node: ListNode | None = head
     while node is not None:
         if id(node) in seen:
-            raise ValueError("в возвращённом связном списке есть цикл")
+            raise ValueError("the returned linked list contains a cycle")
         seen.add(id(node))
         values.append(node.val)
         node = node.next
@@ -80,7 +80,7 @@ def _dump_list(head: ListNode) -> list[int]:
 
 
 def _build_tree(values: list[int | None]) -> TreeNode | None:
-    """Собирает дерево из обхода по уровням, как на LeetCode: [1, null, 2, 3]."""
+    """Builds a tree from its level-order traversal, as on LeetCode: [1, null, 2, 3]."""
     if not values or values[0] is None:
         return None
     root = TreeNode(values[0])

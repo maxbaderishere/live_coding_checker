@@ -1,7 +1,7 @@
 # Binary Search
 
-Дан отсортированный по возрастанию массив `nums` без повторов и число `target`. Верни индекс `target` или `-1`, если его нет.
+Given an array `nums` sorted in ascending order without duplicates and a number `target`, return the index of `target`, or `-1` if it is missing.
 
-Реши за O(log n).
+Solve it in O(log n).
 
-**Пример:** `nums = [-1, 0, 3, 5, 9, 12]`, `target = 9` → `4`
+**Example:** `nums = [-1, 0, 3, 5, 9, 12]`, `target = 9` → `4`

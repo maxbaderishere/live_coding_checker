@@ -1,10 +1,10 @@
 # Min Stack
 
-Реализуй стек, который умеет возвращать минимум:
+Implement a stack that can return its minimum:
 
-- `push(val)` кладёт элемент на вершину
-- `pop()` удаляет верхний элемент
-- `top()` возвращает верхний элемент
-- `getMin()` возвращает минимальный элемент стека
+- `push(val)` puts an element on top
+- `pop()` removes the top element
+- `top()` returns the top element
+- `getMin()` returns the smallest element in the stack
 
-Все операции должны работать за O(1). `pop`, `top` и `getMin` вызываются только на непустом стеке.
+All operations must run in O(1). `pop`, `top` and `getMin` are only called on a non-empty stack.

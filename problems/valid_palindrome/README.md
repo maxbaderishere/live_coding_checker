@@ -1,5 +1,5 @@
 # Valid Palindrome
 
-Дана строка `s`. Верни `true`, если она читается одинаково в обе стороны. Учитывай только латинские буквы и цифры, регистр не важен.
+Given a string `s`, return `true` if it reads the same in both directions. Consider only English letters and digits, and ignore case.
 
-**Пример:** `"A man, a plan, a canal: Panama"` → `true`
+**Example:** `"A man, a plan, a canal: Panama"` → `true`

@@ -1,1 +1,1 @@
-"""Локальный тестировщик задач в стиле LeetCode."""
+"""Local LeetCode-style judge for coding problems."""
